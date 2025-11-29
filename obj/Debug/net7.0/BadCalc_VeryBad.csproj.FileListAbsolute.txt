@@ -1,0 +1,14 @@
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\bin\Debug\net7.0\BadCalc_VeryBad.exe
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\bin\Debug\net7.0\BadCalc_VeryBad.deps.json
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\bin\Debug\net7.0\BadCalc_VeryBad.runtimeconfig.json
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\bin\Debug\net7.0\BadCalc_VeryBad.dll
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\bin\Debug\net7.0\BadCalc_VeryBad.pdb
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\BadCalc_VeryBad.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\BadCalc_VeryBad.AssemblyInfoInputs.cache
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\BadCalc_VeryBad.AssemblyInfo.cs
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\BadCalc_VeryBad.csproj.CoreCompileInputs.cache
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\BadCalc_VeryBad.dll
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\refint\BadCalc_VeryBad.dll
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\BadCalc_VeryBad.pdb
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\BadCalc_VeryBad.genruntimeconfig.cache
+C:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\obj\Debug\net7.0\ref\BadCalc_VeryBad.dll

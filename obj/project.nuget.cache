@@ -1,0 +1,10 @@
+{
+  "version": 2,
+  "dgSpecHash": "E7m2WhSkfC8=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\danna\\Downloads\\ejercicio1\\LaMalaCalculadora\\LaMalaCalculadora\\BadCalc_VeryBad.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\danna\\.nuget\\packages\\sonaranalyzer.csharp\\10.15.0.120848\\sonaranalyzer.csharp.10.15.0.120848.nupkg.sha512"
+  ],
+  "logs": []
+}

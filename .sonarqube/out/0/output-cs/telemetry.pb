@@ -1,0 +1,1 @@
+pRZC:\Users\danna\Downloads\csharp\LaMalaCalculadora\LaMalaCalculadora\BadCalc_VeryBad.csproj¢net7.0òCSharp11
